@@ -9,7 +9,7 @@ Basically you need to add this below the "onForward" function in the index.js of
         this.refs.navigator.push(route);
     },
 
-Then create a ref="navigator" to the navigator component:
+Then create a ref="navigator" to the navigator component towards the bottom of index.js:
 
       <Navigator
         ref="navigator"

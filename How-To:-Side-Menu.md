@@ -25,4 +25,4 @@ Now when you create your <Router /> make sure you add a ref for it:
 
 And you can now tell the router to open a specific scene easily from any function in your  top-level component:
 
-   this.refs.router.openRoute(newRoute); 
+    this.refs.router.openRoute(newRoute); 
